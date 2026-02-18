@@ -1,0 +1,241 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+    /* font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; Pricipal para titulos  */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-image: url("/Imagenes/Fondo.png.jpeg");
+    background-size: cover;      /* Ajusta la imagen a la pantalla */
+    background-position: center; /* Centra la imagen */
+    background-repeat: no-repeat;/* Evita que se repita */
+    display: flex   ;
+    align-items: center;
+    justify-content: center;
+    gap: 5vh;
+}
+
+aside{
+    width: 100vh;
+    height:90vh ;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 6vh;
+    color: #CFA24F;
+    text-align: center;
+    flex-direction: column;
+    gap: 5vh;   
+
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+aside h1{
+    margin-bottom: 70px;
+}
+aside h1 a{
+    color: white;
+}
+.wrapper {
+    height: 0vh;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3vh;
+    }
+
+.effect-wrapper {
+    margin-top: 50px;
+    text-align: center;
+    font-weight: normal;
+    }
+
+#typed {
+    font-weight: bold;
+    color: white;
+}
+
+.cursor {
+    width: 3px;
+    display: inline-block;
+    background-color: #b0ff95;
+    animation: blinker 900ms infinite;
+}
+
+.cursor.typing-true {
+    animation: none;
+}
+
+@keyframes blinker {
+	0% { background-color: white; }
+	50% { background-color: transparent; }
+	100% { background-color: white; }
+}
+
+
+
+
+
+
+
+
+/*///////////////////////////////////////Section del LOGIN///////////////////////////////////////////////////////////////////////*/
+
+.login{
+    width: 70vh;
+    height: 90vh;
+    background-color: #222121;
+    border:  1px solid;
+    border-radius: 20px;
+    border-color: #CFA24F;
+}
+.logoytexto{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+
+}
+
+/*Logo de la marca */
+.logo{
+    width: 20vh;
+    height:20vh ; 
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.logo img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/*Texto de bienvenida*/
+.textoBienvenido{
+    color: #CFA24F;
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+    margin-top: 17px;
+}
+.textoBienvenido h3{
+    font-size: 5vh;
+}
+.textoBienvenido h1{
+    font-size: 5vh;
+    color: white;
+}
+
+
+/*Zona de los imput del login*/
+.textBox{
+    width: 100%;
+    margin-top: 2vh;
+    height: 60%;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4vh;
+
+}
+
+.textBox1{
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.textBox1 label{
+    margin-right: 36vh;
+} 
+
+.textBox2{
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.textBox2 label{
+    margin-right: 43vh;
+} 
+
+
+
+
+
+label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #CFA24F;        
+    font-size: 3vh;
+}
+
+input {
+    width: 90%;
+    height: 10vh;
+    padding: 10px 14px;
+    border: 1px solid #CFA24F;   
+    background-color: #000;      
+    color: #CFA24F;              
+    font-size: 1rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+input::placeholder {
+    color: #888;
+    font-size: 3vh;
+}
+
+input:focus {
+    outline: none;
+    border-color: #CFA24F;        
+}
+
+button {
+    width: 86%;
+    background-color: #000;       
+    color: #CFA24F;               
+    border: 1px solid #CFA24F;    
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;   
+    border-radius: 4px;
+    height: auto;
+}
+
+button:hover {
+    background-color: #CFA24F;    
+    color: #000;                 
+    transform: scale(1.05);       
+    }
+
+.nuevo_Rcontra{
+    width: 100%;
+    height: auto;
+    margin-top: 1vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2vh;
+
+}
+.nuevo_Rcontra button{
+    width: 45%;
+    height: 6vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 1rem;
+}
+

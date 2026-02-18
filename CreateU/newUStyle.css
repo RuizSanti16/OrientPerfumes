@@ -1,0 +1,189 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    width: auto;
+    min-height: 100vh;
+    background-image: url("/Imagenes/Fondo.png.jpeg");
+    background-size: cover;   
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex   ;
+    align-items: center;
+    justify-content: center;
+}
+
+aside{
+    width: 100vh;
+    height:90vh ;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 6vh;
+    color: #CFA24F;
+    text-align: center;
+    flex-direction: column;
+    gap: 5vh;   
+
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+aside h1{
+    margin-bottom: 70px;
+}
+aside h1 a{
+    color: white;
+}
+.wrapper {
+    height: 0vh;
+    width: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2vh;
+    }
+
+.effect-wrapper {
+    margin-top: 50px;
+    text-align: center;
+    font-weight: normal;
+    }
+
+#typed {
+    font-weight: bold;
+    color: white;
+}
+
+.cursor {
+    width: 3px;
+    display: inline-block;
+    background-color: #b0ff95;
+    animation: blinker 900ms infinite;
+}
+
+.cursor.typing-true {
+    animation: none;
+}
+
+@keyframes blinker {
+	0% { background-color: white; }
+	50% { background-color: transparent; }
+	100% { background-color: white; }
+}
+
+
+/*Section del LOGIN*/
+.loginCrearUsuario{
+    width: 70vh;
+    height: 90vh;
+    background-color: #222121;
+    border: 1px solid;
+    border-radius: 20px;
+    border-color: #CFA24F;
+}
+.LogoRegistro{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+}
+
+/*Logo de la marca */
+.LogoNewU{
+    width: 20vh;
+    height:20vh ; 
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.LogoNewU img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.textoCrearU{
+    color: #CFA24F;
+    gap: 2vh;
+    margin-top: 17px;
+    font-size: 5vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+/*Parte de los label y los input para crear el usuario*/
+.infoText{
+    width: 100%;
+    height: 60%;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1vh;
+}
+.infoText1, .infoText2, .infoText3, .infoText4{
+    width: 80%;
+}
+
+label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #CFA24F;        
+    font-size: 3vh;
+    margin-right: 60%;
+}
+
+input {
+    width: 100%;
+    height: 6vh;
+    padding: 10px 14px;
+    border: 1px solid #CFA24F;   
+    background-color: #000;      
+    color: #CFA24F;              
+    font-size: 1rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+input::placeholder {
+    color: #888;
+    font-size: 3vh;
+}
+
+input:focus {
+    outline: none;
+    border-color: #CFA24F;        
+}
+
+
+.botonesNewU{
+    width: 100%;
+    height: auto;
+    margin-top: 2vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 3vh;
+}
+button {
+    background-color: #000;       
+    color: #CFA24F;               
+    border: 1px solid #CFA24F ;    
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;   
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #CFA24F;    
+    color: #000;                 
+    transform: scale(1.05);       
+    }

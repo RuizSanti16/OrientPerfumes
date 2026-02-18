@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/login/loginSyle.css">
+</head>
+<body>
+    <section class="login">
+
+        <div class="logoytexto">
+            <div class="logo">
+                <img src="/Imagenes/Logo Oriente SIN FONDO.png" alt="">                
+            </div>
+            <div class="textoBienvenido">
+                <h3>OrientPerfumes</h3>
+                <h1>Ingresa Tu Usuario</h1>
+            </div>
+        </div>
+
+        <div class="textBox">
+
+            <di class="textBox1">
+                <label for="nombre">Nombre Usuario</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+            </di>
+
+            <div class="textBox2">
+                <label for="clave">Contraseña</label>
+                <input type="password" id="clave" placeholder="Contraseña" required>
+            </div>
+
+
+            <button type="submit" onclick="window.location.href='/Landin/landing.html'">Entrar</button>
+        </div>
+
+        <div class="nuevo_Rcontra">
+            <button type="button" onclick="window.location.href='/CreateU/newU.html'">Crear Usuario</button>
+            <button type="button" onclick="window.location.href=''">Recuperar Contraseña</button>
+        </div>
+
+    </section>
+
+    <aside class="Wlcome">
+        <h1> <a>Bienvenido a la Familia de</a> OrientPerfumes</h1>
+    <div class="wrapper">
+        <h1 class="effect-wrapper">Perfumeria 100% Original <span id="typed"></span><span class="cursor">&nbsp;</span></h1>
+    </div>
+
+    </aside>
+
+
+    <script src="/login/login.js"></script>
+</body>
+</html>
