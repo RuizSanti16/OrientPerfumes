@@ -4,7 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="/Landin/landing.css">
+    <link rel="stylesheet" href="landing.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:ital@0;1&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
@@ -15,11 +18,14 @@
                 <div class="nav-title">
                     <h1>OrientPerfumes</h1>
                 </div>
-        </nav>
 
-        <div class="elements">
-            
-        </div>
+                <div class="icons">
+                <input type="text" id="searchBar" placeholder="Buscar productos...">                    
+                    <button id="profileBtn" onclick="window.location.href='/login/login.html'">👤</button>
+                    <button id="wishlistBtn">❤️ <span id="wishlistCount">0</span></button>
+                    <button id="cartBtn">🛒 <span id="cartCount">0</span></button>
+                </div>
+        </nav>
     </header>
 
 

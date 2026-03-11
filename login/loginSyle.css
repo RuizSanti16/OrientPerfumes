@@ -19,7 +19,7 @@ body {
 }
 
 aside{
-    width: 100vh;
+    width: 130vh;
     height:90vh ;
     justify-content: center;
     align-items: center;
@@ -29,8 +29,7 @@ aside{
     text-align: center;
     flex-direction: column;
     gap: 5vh;   
-
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-family: "Playfair Display SC", sans-serif;/*para textos principales y titulos */
 
 }
 aside h1{
@@ -121,12 +120,13 @@ aside h1 a{
     flex-direction: column;
     gap: 2vh;
     margin-top: 17px;
+    font-family: "Playfair Display SC", sans-serif;/*para textos principales y titulos */
 }
 .textoBienvenido h3{
-    font-size: 5vh;
+    font-size: 4vh;
 }
 .textoBienvenido h1{
-    font-size: 5vh;
+    font-size: 4vh;
     color: white;
 }
 
@@ -176,6 +176,7 @@ label{
     font-weight: bold;
     color: #CFA24F;        
     font-size: 3vh;
+    font-family: "Playfair Display SC", sans-serif;/*para textos principales y titulos */
 }
 
 input {
@@ -188,6 +189,7 @@ input {
     font-size: 1rem;
     border-radius: 4px;
     transition: all 0.3s ease;
+    font-family: "Roboto Condensed", sans-serif; /* para textos secundarios */
 }
 
 input::placeholder {
@@ -212,6 +214,7 @@ button {
     transition: all 0.3s ease;   
     border-radius: 4px;
     height: auto;
+    font-family: "Roboto Condensed", sans-serif; /* para textos secundarios */
 }
 
 button:hover {

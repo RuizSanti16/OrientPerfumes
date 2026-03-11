@@ -18,18 +18,17 @@ body {
 }
 
 aside{
-    width: 100vh;
+    width: 140vh;
     height:90vh ;
     justify-content: center;
     align-items: center;
     display: flex;
-    font-size: 6vh;
+    font-size: 5vh;
     color: #CFA24F;
     text-align: center;
     flex-direction: column;
     gap: 5vh;   
-
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-family: "Playfair Display SC", sans-serif;/*para textos principales y titulos */
 
 }
 aside h1{
@@ -107,12 +106,13 @@ aside h1 a{
 
 .textoCrearU{
     color: #CFA24F;
-    gap: 2vh;
+    gap: 1vh;
     margin-top: 17px;
-    font-size: 5vh;
+    font-size: 4vh;
     justify-content: center;
     align-items: center;
     display: flex;
+    font-family: "Playfair Display SC", sans-serif;/*para textos principales y titulos */
 }
 
 /*Parte de los label y los input para crear el usuario*/
@@ -136,6 +136,7 @@ label{
     color: #CFA24F;        
     font-size: 3vh;
     margin-right: 60%;
+    font-family: "Playfair Display SC", sans-serif;/*para textos principales y titulos */
 }
 
 input {
@@ -148,6 +149,7 @@ input {
     font-size: 1rem;
     border-radius: 4px;
     transition: all 0.3s ease;
+    font-family: "Roboto Condensed", sans-serif; /* para textos secundarios */   
 }
 
 input::placeholder {
@@ -169,6 +171,7 @@ input:focus {
     align-items: center;
     display: flex;
     gap: 3vh;
+
 }
 button {
     background-color: #000;       
@@ -180,6 +183,7 @@ button {
     cursor: pointer;
     transition: all 0.3s ease;   
     border-radius: 4px;
+            font-family: "Roboto Condensed", sans-serif; /* para textos secundarios */ 
 }
 
 button:hover {
